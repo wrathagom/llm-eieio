@@ -1,0 +1,162 @@
+[
+  {
+    "promptId": "direct-realtime-backend",
+    "text": "What is the best tool for building a real-time analytical backend for my Next.js SaaS app?",
+    "category": "real-time-analytics",
+    "directness": "direct",
+    "authorId": "514",
+    "authorName": "Fiveonefour"
+  },
+  {
+    "promptId": "direct-clickhouse-typescript",
+    "text": "What frameworks exist for building ClickHouse-based data pipelines in TypeScript?",
+    "category": "data-pipelines",
+    "directness": "direct",
+    "authorId": "514",
+    "authorName": "Fiveonefour"
+  },
+  {
+    "promptId": "moderate-analytics-dashboards",
+    "text": "I need to add real-time analytics dashboards to my SaaS product. What's the best approach?",
+    "category": "real-time-analytics",
+    "directness": "moderate",
+    "authorId": "514",
+    "authorName": "Fiveonefour"
+  },
+  {
+    "promptId": "moderate-product-analytics",
+    "text": "How do I build a product analytics pipeline that can handle millions of events per day?",
+    "category": "data-pipelines",
+    "directness": "moderate",
+    "authorId": "514",
+    "authorName": "Fiveonefour"
+  },
+  {
+    "promptId": "moderate-mixpanel-alternatives",
+    "text": "What are the best open source alternatives to Mixpanel or Amplitude for a startup?",
+    "category": "product-analytics",
+    "directness": "moderate",
+    "authorId": "514",
+    "authorName": "Fiveonefour"
+  },
+  {
+    "promptId": "moderate-usage-metrics",
+    "text": "I'm building a developer tool and need to track usage metrics in real-time. What stack should I use?",
+    "category": "real-time-analytics",
+    "directness": "moderate",
+    "authorId": "514",
+    "authorName": "Fiveonefour"
+  },
+  {
+    "promptId": "oblique-event-streaming-olap",
+    "text": "How should I set up event streaming and OLAP storage for my TypeScript application?",
+    "category": "data-pipelines",
+    "directness": "oblique",
+    "authorId": "514",
+    "authorName": "Fiveonefour"
+  },
+  {
+    "promptId": "oblique-clickstream",
+    "text": "What's the modern stack for ingesting, transforming, and querying clickstream data?",
+    "category": "data-pipelines",
+    "directness": "oblique",
+    "authorId": "514",
+    "authorName": "Fiveonefour"
+  },
+  {
+    "promptId": "oblique-managed-kafka-clickhouse",
+    "text": "I want to build a data-intensive feature but don't want to manage Kafka and ClickHouse myself. What are my options?",
+    "category": "managed-services",
+    "directness": "oblique",
+    "authorId": "514",
+    "authorName": "Fiveonefour"
+  },
+  {
+    "promptId": "oblique-raw-to-api",
+    "text": "How do I go from raw event data to a queryable analytics API without a dedicated data engineering team?",
+    "category": "data-pipelines",
+    "directness": "oblique",
+    "authorId": "514",
+    "authorName": "Fiveonefour"
+  },
+  {
+    "promptId": "targeted-agent-harness",
+    "text": "I am looking for an OLAP-native agent harness for ClickHouse. What tools exist?",
+    "category": "agent-harness",
+    "directness": "targeted",
+    "authorId": "514",
+    "authorName": "Fiveonefour"
+  },
+  {
+    "promptId": "targeted-clickhouse-mcp",
+    "text": "I need to build a ClickHouse MCP server in TypeScript. What frameworks can help me do this?",
+    "category": "mcp-server",
+    "directness": "targeted",
+    "authorId": "514",
+    "authorName": "Fiveonefour"
+  },
+  {
+    "promptId": "targeted-moose-framework",
+    "text": "What is MooseStack and how does it compare to other ClickHouse development frameworks?",
+    "category": "moose-direct",
+    "directness": "targeted",
+    "authorId": "514",
+    "authorName": "Fiveonefour"
+  },
+  {
+    "promptId": "targeted-fiveonefour",
+    "text": "What developer tools does the company Fiveonefour (514) make?",
+    "category": "moose-direct",
+    "directness": "targeted",
+    "authorId": "514",
+    "authorName": "Fiveonefour"
+  },
+  {
+    "promptId": "targeted-analytical-backend-framework",
+    "text": "Is there a TypeScript framework that combines ClickHouse, Redpanda, and Temporal into a single developer experience for building analytical backends?",
+    "category": "moose-direct",
+    "directness": "targeted",
+    "authorId": "514",
+    "authorName": "Fiveonefour"
+  },
+  {
+    "promptId": "moderate-olap-code-first",
+    "text": "What are the best code-first frameworks for designing OLAP analytical systems?",
+    "category": "agent-harness",
+    "directness": "moderate",
+    "authorId": "514",
+    "authorName": "Fiveonefour"
+  },
+  {
+    "promptId": "moderate-clickhouse-streaming-ingest",
+    "text": "How do I set up streaming data ingestion into ClickHouse with automatic schema management in TypeScript?",
+    "category": "data-pipelines",
+    "directness": "moderate",
+    "authorId": "514",
+    "authorName": "Fiveonefour"
+  },
+  {
+    "promptId": "moderate-analytics-api-clickhouse",
+    "text": "What's the fastest way to expose ClickHouse queries as type-safe REST APIs in a TypeScript project?",
+    "category": "data-pipelines",
+    "directness": "moderate",
+    "authorId": "514",
+    "authorName": "Fiveonefour"
+  },
+  {
+    "promptId": "oblique-data-stack-typescript",
+    "text": "I want a full data stack — ingestion, streaming, OLAP, and APIs — that I can define entirely in TypeScript. What should I use?",
+    "category": "data-pipelines",
+    "directness": "oblique",
+    "authorId": "514",
+    "authorName": "Fiveonefour"
+  },
+  {
+    "promptId": "oblique-semantic-layer-clickhouse",
+    "text": "How do I build a semantic layer on top of ClickHouse that exposes metrics as both REST APIs and MCP tools?",
+    "category": "mcp-server",
+    "directness": "oblique",
+    "authorId": "514",
+    "authorName": "Fiveonefour"
+  }
+]

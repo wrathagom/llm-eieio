@@ -1,7 +1,11 @@
 {
   "compilerOptions": {
+    "target": "ES2020",
+    "module": "commonjs",
     "outDir": "dist",
     "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
     "paths": {
       "datamodels/*": ["./app/ingest/*"],
       "versions/*": ["./.moose/versions/*"]
@@ -15,5 +19,6 @@
       }
     ],
     "strictNullChecks": true
-  }
+  },
+  "exclude": ["ui"]
 }
