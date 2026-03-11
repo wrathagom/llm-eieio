@@ -1,8 +1,25 @@
+# Moose
 .moose
-node_modules
 dist
+
+# Dependencies
+node_modules
+
+# Testing
 coverage
+
+# TypeScript
 .ts-node
+
+# Environment
 .env
 .env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
 
